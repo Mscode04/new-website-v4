@@ -47,18 +47,17 @@ export default function Hero() {
 
   return (
     <section 
-      style={{ height: "100dvh" }} 
-      className="relative flex flex-col justify-between overflow-hidden"
+      className="relative flex flex-col justify-between overflow-hidden h-[88dvh] md:h-[100dvh]"
     >
       {/* Navbar Spacer */}
-      <div className="h-24 w-full shrink-0" />
+      <div className="h-14 md:h-24 w-full shrink-0" />
 
-      <div className="flex-1 flex flex-col items-center justify-center max-w-4xl mx-auto px-6 text-center z-20 relative min-h-0 pt-4 md:pt-8">
+      <div className="flex-1 flex flex-col items-center justify-center max-w-4xl mx-auto px-6 text-center z-20 relative min-h-0 pt-2 md:pt-8">
         <motion.h1
           initial={{ opacity: 0, y: 24, filter: "blur(4px)" }}
           animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
           transition={{ ...cinematicTransition, delay: 0.1 }}
-          className="hero-title text-4xl sm:text-5xl md:text-7xl lg:text-8xl font-bold tracking-tighter text-zinc-900 dark:text-[#f5f5f5] mb-3 md:mb-5 leading-[1.1]"
+          className="hero-title text-[2.65rem] xs:text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold tracking-tighter text-zinc-900 dark:text-[#f5f5f5] mb-2.5 md:mb-5 leading-[1.1]"
         >
           Zero-Barrier <br className="hidden md:block" />
           <span className="text-transparent bg-clip-text bg-gradient-to-l from-zinc-400 to-black dark:from-[#9DDB2C] dark:to-[#f5f5f5]">
@@ -70,7 +69,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 24, filter: "blur(4px)" }}
           animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
           transition={{ ...cinematicTransition, delay: 0.3 }}
-          className="hero-subtitle text-sm sm:text-base md:text-lg lg:text-xl text-zinc-500 max-w-2xl mx-auto mb-5 md:mb-8 leading-relaxed font-light tracking-wide"
+          className="hero-subtitle text-sm sm:text-base md:text-lg lg:text-xl text-zinc-500 max-w-2xl mx-auto mb-4 md:mb-8 leading-relaxed font-light tracking-wide"
         >
           AI-powered speech therapy that adapts to every voice. Real-time analysis, personalized insights, and continuous care.
         </motion.p>
@@ -79,12 +78,12 @@ export default function Hero() {
           initial={{ opacity: 0, y: 24, filter: "blur(4px)" }}
           animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
           transition={{ ...cinematicTransition, delay: 0.5 }}
-          className="flex flex-col sm:flex-row items-center justify-center gap-4"
+          className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 w-full sm:w-auto"
         >
           <a
             href="#"
             onClick={(e) => handleAuthAction(e, "login")}
-            className="flex items-center px-6 py-3.5 md:px-8 md:py-4 bg-zinc-900 dark:bg-[#9DDB2C] text-white dark:text-zinc-900 rounded-full font-medium hover:bg-zinc-800 dark:hover:bg-[#8BC91F] transition-all duration-500 group shadow-lg shadow-black/5 hover:shadow-[0_0_40px_-10px_rgba(157,219,44,0.4)] text-sm md:text-base"
+            className="flex items-center justify-center w-full sm:w-auto px-5 py-3 md:px-8 md:py-4 bg-zinc-900 dark:bg-[#9DDB2C] text-white dark:text-zinc-900 rounded-full font-medium hover:bg-zinc-800 dark:hover:bg-[#8BC91F] transition-all duration-500 group shadow-lg shadow-black/5 hover:shadow-[0_0_40px_-10px_rgba(157,219,44,0.4)] text-xs sm:text-sm md:text-base"
           >
             Take Free Speech Test
             <ArrowRight className="ml-2 md:ml-3 w-4 h-4 transition-transform duration-500 group-hover:translate-x-2" />
@@ -93,7 +92,7 @@ export default function Hero() {
             href="https://community.zlaqa.com"
             target="_blank"
             rel="noopener noreferrer"
-            className="px-6 py-3.5 md:px-8 md:py-4 border border-zinc-200 dark:border-zinc-800/50 bg-white/50 dark:bg-[#111111]/50 backdrop-blur-xl text-zinc-600 dark:text-[#a1a1aa] rounded-full font-medium hover:bg-zinc-50 dark:hover:bg-[#1a1a1a] hover:text-zinc-900 dark:hover:text-white hover:border-zinc-300 dark:hover:border-zinc-700 transition-all duration-500 group shadow-lg shadow-black/5 text-sm md:text-base"
+            className="flex items-center justify-center w-full sm:w-auto px-5 py-3 md:px-8 md:py-4 border border-zinc-200 dark:border-zinc-800/50 bg-white/50 dark:bg-[#111111]/50 backdrop-blur-xl text-zinc-600 dark:text-[#a1a1aa] rounded-full font-medium hover:bg-zinc-50 dark:hover:bg-[#1a1a1a] hover:text-zinc-900 dark:hover:text-white hover:border-zinc-300 dark:hover:border-zinc-700 transition-all duration-500 group shadow-lg shadow-black/5 text-xs sm:text-sm md:text-base"
           >
             Join Community
           </a>
@@ -102,7 +101,7 @@ export default function Hero() {
 
       {/* Waveform */}
       <div
-        className="relative w-full h-20 md:h-28 shrink-0 flex items-center justify-between px-2 gap-[1px] md:gap-1"
+        className="relative w-full h-16 md:h-28 shrink-0 flex items-center justify-between px-2 gap-[1px] md:gap-1"
       >
         <div className="contents">
           {bars.map((bar) => {

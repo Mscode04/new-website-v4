@@ -50,7 +50,7 @@ export default function LiveStats() {
   };
 
   return (
-    <section className="py-16 bg-transparent relative overflow-hidden">
+    <section className="pt-8 pb-16 md:py-16 bg-transparent relative overflow-hidden">
       <div
         className="absolute inset-0 opacity-50"
         style={{

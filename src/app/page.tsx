@@ -1,5 +1,4 @@
 import Hero from "@/components/landing/Hero";
-import LiveStats from "@/components/landing/LiveStats";
 import ComparisonCards from "@/components/landing/ComparisonCards";
 import FoundersNote from "@/components/landing/FoundersNote";
 import ZlaqaCommunityHub from "@/components/landing/ZlaqaCommunityHub";
@@ -81,7 +80,6 @@ export default function Home() {
 
       <Hero />
 
-      <LiveStats />
       <ComparisonCards />
       <ZlaqaProgressiveSlider />
       <DoctorsTeaser />

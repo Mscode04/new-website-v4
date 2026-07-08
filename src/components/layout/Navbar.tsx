@@ -25,8 +25,6 @@ export default function Navbar() {
 
   return (
     <>
-      <div className="block sm:hidden min-h-16">&nbsp;</div>
-
       <div className="fixed top-0 left-0 right-0 z-50 flex justify-center pt-4 md:pt-5 px-3 sm:px-4 pointer-events-none">
         <nav
           id="navbar"

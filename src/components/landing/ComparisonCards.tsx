@@ -43,7 +43,7 @@ export default function ComparisonCards() {
   };
 
   return (
-    <section id="comparison" className="pt-24 pb-16 px-6 relative overflow-hidden bg-transparent">
+    <section id="comparison" className="pt-8 md:pt-14 pb-16 px-6 relative overflow-hidden bg-transparent">
 
       <div className="max-w-5xl mx-auto relative z-10">
         {/* Header */}
