@@ -12,8 +12,6 @@ export const metadata: Metadata = {
   title: "ZLAQA — World's First AI Speech Therapy Platform | Kerala",
   description: "Discover ZLAQA, India's AI-powered speech therapy platform. Zero-barrier speech intelligence for stuttering, articulation, and post-stroke recovery.",
 };
-// zlaqa ai labs
-// test zlaqa
 export default function Home() {
   const jsonLd = {
     "@context": "https://schema.org",

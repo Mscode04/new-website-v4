@@ -23,6 +23,7 @@ export default function Hero() {
   const [totalBars, setTotalBars] = useState(160);
   const [bars, setBars] = useState<any[]>(defaultBars);
 
+  
   // Cinematic luxury easing
   const cinematicTransition = { duration: 1.2, ease: [0.16, 1, 0.3, 1] };
 
@@ -44,6 +45,7 @@ export default function Hero() {
     });
     setBars(generatedBars);
   }, [isHoveringMic]);
+
 
   return (
     <section 
