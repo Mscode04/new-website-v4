@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import { Caveat } from "next/font/google";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
+import Image from "next/image";
 
 const caveat = Caveat({ subsets: ["latin"], weight: "600" });
 
@@ -64,9 +65,11 @@ export default function FoundersNote() {
                 </p>
                 <div className="flex items-center gap-4 mt-6">
                   <div className="w-12 h-12 rounded-full overflow-hidden border border-zinc-200 dark:border-zinc-800 shrink-0">
-                    <img 
+                    <Image 
                       src="/shaheen..JPEG" 
                       alt="Shaheen K P" 
+                      width={48}
+                      height={48}
                       className="w-full h-full object-cover"
                     />
                   </div>

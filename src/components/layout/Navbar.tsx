@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { useState, useEffect } from "react";
 import { Sun, Moon } from "lucide-react";
 import { handleAuthAction } from "@/config/site";
@@ -38,10 +39,12 @@ export default function Navbar() {
               href="/"
               className="flex items-center gap-2 group relative z-10 transition-transform hover:scale-105"
             >
-              {/* Using a standard img tag to match the original django template exact styling without Next.js Image wrapper issues */}
-              <img
+              <Image
                 src="/zlaqa-logo.png"
                 alt="ZLAQA AI"
+                width={180}
+                height={112}
+                priority
                 className="h-28 w-auto -my-10 transition-all duration-300 dark:invert"
               />
             </Link>

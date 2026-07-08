@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { Mail, MapPin } from "lucide-react";
 import { handleAuthAction } from "@/config/site";
 
@@ -10,9 +11,11 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto">
         <div className="grid md:grid-cols-2 lg:grid-cols-5 gap-10 md:gap-12 mb-12 md:mb-14">
           <div className="lg:col-span-2 space-y-5 md:space-y-6">
-            <img
+            <Image
               src="/zlaqa-logo-white.png"
               alt="ZLAQA AI"
+              width={160}
+              height={96}
               className="h-24 w-auto -my-8 -ml-5 transition-all duration-300"
             />
             <p className="text-zinc-400 max-w-sm text-sm md:text-base leading-relaxed">
