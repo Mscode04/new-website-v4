@@ -1,0 +1,11 @@
+# agents.txt for zlaqa.com
+
+User-agent: *
+Allow: /
+Purpose: informational
+Entity-name: ZLAQA
+Entity-type: AI speech therapy platform
+Entity-description: AI-powered speech intelligence and therapy platform for stuttering, articulation disorders, and post-stroke speech recovery. World's first AI speech therapy platform, Kerala-first launch.
+Contact: support@zlaqa.com
+Sitemap: https://www.zlaqa.com/sitemap.xml
+Llms-file: https://www.zlaqa.com/llms.txt
